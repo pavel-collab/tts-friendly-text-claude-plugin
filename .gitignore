@@ -1,0 +1,42 @@
+# Claude Code — локальные настройки и разрешения
+.claude/
+
+# Виртуальное окружение Python
+.venv/
+venv/
+env/
+
+# Вывод graphify (генерируется, восстановим прогоном)
+graphify-out/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Редакторы
+.idea/
+.vscode/
+*.swp
+*~
+
+# Секреты и локальное окружение
+.env
+.env.*
+!.env.example
+
+# Временные файлы и аудио, генерируемое прогонами say
+*.log
+tmp/
+*.aiff
+*.wav
+*.m4a
